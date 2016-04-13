@@ -1,0 +1,2 @@
+Trong số những món đồ dành cho nàng công sở thì chân váy bút chì có thể coi là mang vẻ đẹp sang trọng và thanh lịch nhất. Video Mẫu chân váy bút chì đẹp - Xu hướng chọn [chân váy bút chì](https://www.youtube.com/watch?v=NyQzP8wmfOY) 2016 sẽ giúp bạn chọn được mẫu chân váy bút chì đẹp và ưng ý nhất cho bạn.
+https://www.youtube.com/watch?v=NyQzP8wmfOY
